@@ -1,25 +1,35 @@
 # AIFFEL_Quest_LLM
 
 - AIFFEL 캠퍼스 LLM 엔지니어 과정의 퀘스트(프로젝트, 피어리뷰) 수행 결과물을 모아둔 레포지토리입니다.
-- 각 폴더 최하위에는 프로젝트 코드와 함께 피어 리뷰를 위한 PRT(Peer Review Template) 기반 README.md가 있습니다.
+- 각 폴더 최하위에는 프로젝트 코드와 함께 피어 리뷰를 위한 PRT(Peer Review Template) 기반 README.md가 포함되어 있습니다.
 
 ## 레포지토리 구조
 
 ```
 aiffel
-├── DL        # 딥러닝 기초 모듈의 퀘스트
+├── DL                  # 머신러닝과 딥러닝(Deep Learning) 기초 모듈의 퀘스트
 │   └── DL01
-├── NLP       # 자연어 처리 기초 모듈의 퀘스트
+│       └── README.md
+├── NLP                 # 자연어 처리(Natural Language Processing) 기초 모듈의 퀘스트
 │   ├── NLP01
+│   │   └── README.md
 │   ├── NLP02
+│   │   └── README.md
 │   ├── NLP03
+│   │   └── README.md
 │   ├── NLP04
+│   │   └── README.md
 │   └── NLP05
-├── LLM       # LLM 모듈의 퀘스트
+│       └── README.md
+├── LLM                 # LLM(Large Language Model) 모듈의 퀘스트
 │   ├── LLM01
+│   │   └── README.md
 │   ├── LLM02
+│   │   └── README.md
 │   └── LLM03
-└── Python    # 파이썬 모듈의 퀘스트
+│       └── README.md
+└── Python              # 파이썬 모듈의 퀘스트
+    └── README.md
 ```
 
-각 퀘스트 폴더 안에 README.md가 있고, 프로젝트를 할 때마다 노트북과 코드를 추가합니다.
+각 퀘스트 폴더(`DL01`, `NLP01` ~ `NLP05`, `LLM01` ~ `LLM03`)는 하나의 프로젝트 단위이며, 프로젝트 진행 후 결과물(노트북, 코드 등)이 추가됩니다.
